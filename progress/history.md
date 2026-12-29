@@ -58,3 +58,7 @@
 ## 2026-11-19 — 0.9.0 closed
 
 The maintainer validated FEAT-039 to FEAT-048 ("dalas por validadas las features") after reviewing the 0.9.0 build and the new dashboard screenshot. That validation also closed the backlog item on verifying the legacy save verifier's retirement under FEAT-040.
+
+## GitHub Sponsors
+
+Added the repository funding file and a README link and verified the sponsor URL in the 0.9.0 VSIX. Awaiting maintainer review.

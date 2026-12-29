@@ -175,6 +175,12 @@ Issues and PRs welcome at [github.com/marcmassa/harness-manager](https://github.
 
 ---
 
+## Support
+
+[Support my work on Harness Dashboard through GitHub Sponsors](https://github.com/sponsors/marcmassa).
+
+---
+
 ## License
 
 MIT © Marc Massa
