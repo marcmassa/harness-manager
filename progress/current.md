@@ -1,6 +1,11 @@
 # Current session state
 
-Version 0.9.0 (Bring Your Own Harness) is declared: `package.json`, CHANGELOG and README describe the release.
+0.9.1 is prepared for review, not published. The Sponsor link is in the VSIX.
+The development dependency patches passed npm ci, both audits, 1,024 unit tests,
+coverage, all 33 checks and the size gate. Next, verify Extension Host results in CI
+and await maintainer review. No tag or publication is part of this change.
+
+## Previous release notes (0.9.0)
 
 The branches are stacked: `spec/tree-view-presentation` (FEAT-046, FEAT-047), then `spec/shared-abstractions` (FEAT-048) on top. They are not yet pushed. FEAT-039 to FEAT-045 are already on `main` (PR #32).
 

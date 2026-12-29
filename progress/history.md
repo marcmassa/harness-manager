@@ -62,3 +62,8 @@ The maintainer validated FEAT-039 to FEAT-048 ("dalas por validadas las features
 ## GitHub Sponsors
 
 Added the repository funding file and a README link and verified the sponsor URL in the 0.9.0 VSIX. Awaiting maintainer review.
+
+## 0.9.1 candidate
+
+Verified the Sponsor metadata and patched development dependencies (Vite, semver, minimatch).
+Both npm audits reported zero advisories. Unit tests, check.sh and the VSIX gate passed. Pending review.
