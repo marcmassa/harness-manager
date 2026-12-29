@@ -12,6 +12,21 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [0.9.1] — Unreleased
+
+### Added
+
+- Link to GitHub Sponsors from the extension listing, README and repository.
+
+### Security
+
+- Update development tools to address advisories in Vite (8.3.7), semver (7.8.6)
+  and minimatch (11.0.10). These packages are used for tests and packaging.
+  The extension's runtime dependencies are unchanged.
+- Clarify that security support follows the latest published patch.
+
+---
+
 ## [0.9.0] — 2026-11-19
 
 > **Bring Your Own Harness.** Every capability reads, evaluates and prices the harness a workspace already has, built-in format or declared profile, without assuming a framework. 1024 unit tests and 19 Extension Host runs pass; the VSIX is 346,545 bytes.

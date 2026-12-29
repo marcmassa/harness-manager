@@ -2,14 +2,9 @@
 
 ## Supported Versions
 
-Security fixes are delivered on the latest patch release. Users should install
-the newest available VSIX rather than remain on an older patch.
-
-| Version | Supported |
-| ------- | --------- |
-| 0.8.2   | ✅ |
-| 0.8.1   | ❌ |
-| < 0.8.1 | ❌ |
+Only the latest published patch release is supported. Install the newest
+available VSIX from [GitHub Releases](https://github.com/marcmassa/harness-manager/releases).
+Earlier releases do not receive security backports.
 
 ## Reporting a Vulnerability
 
