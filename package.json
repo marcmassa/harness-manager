@@ -23,6 +23,7 @@
   ],
   "categories": ["Visualization", "Other"],
   "repository": { "type": "git", "url": "https://github.com/marcmassa/harness-manager" },
+  "sponsor": { "url": "https://github.com/sponsors/marcmassa" },
   "bugs": { "url": "https://github.com/marcmassa/harness-manager/issues" },
   "engines": { "vscode": "^1.85.0" },
   "type": "module",
